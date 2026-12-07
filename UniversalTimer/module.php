@@ -7,7 +7,6 @@ require_once __DIR__ . '/../libs/_traits.php';
 
 /** Namespaced traits */
 use Wilkware\UniversalTimer\DebugHelper;
-use Wilkware\UniversalTimer\EventHelper;
 use Wilkware\UniversalTimer\FormHelper;
 use Wilkware\UniversalTimer\VariableHelper;
 
@@ -21,7 +20,6 @@ class UniversalTimer extends IPSModuleStrict
     // -------------------------------------------------------------------------
 
     use DebugHelper;
-    use EventHelper;
     use FormHelper;
     use VariableHelper;
 
